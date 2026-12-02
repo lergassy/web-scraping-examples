@@ -1,8 +1,10 @@
 # Get real eBay sold prices (comps) by keyword
 
+> *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
 Goal: see what an item actually sells for — not asking prices. Sold listings with price, shipping, sold date, condition and auction/Buy-It-Now flag, plus the median price per keyword. Works on 8 eBay sites.
 
-Actor: **[eBay Sold Listings Scraper](https://apify.com/apimy/ebay-sold-listings-scraper)** (`apimy/ebay-sold-listings-scraper`)
+Actor: **[eBay Sold Listings Scraper](https://apify.com/apimy/ebay-sold-listings-scraper?fpr=wmeplu)** (`apimy/ebay-sold-listings-scraper`)
 
 Input:
 

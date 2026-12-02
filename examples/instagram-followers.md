@@ -1,8 +1,10 @@
 # Export Instagram followers and following, track unfollows
 
+> *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
 Goal: export the followers and following lists of a public Instagram account, mark mutual follows, and on repeated runs see who followed or unfollowed — without logging in with your own account.
 
-Actor: **[Instagram Followers Scraper](https://apify.com/apimy/instagram-followers-scraper)** (`apimy/instagram-followers-scraper`)
+Actor: **[Instagram Followers Scraper](https://apify.com/apimy/instagram-followers-scraper?fpr=wmeplu)** (`apimy/instagram-followers-scraper`)
 
 Input:
 
