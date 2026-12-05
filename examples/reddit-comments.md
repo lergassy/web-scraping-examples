@@ -1,6 +1,6 @@
-# Export all comments of a Reddit post (no API key)
-
 > *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
+# Export all comments of a Reddit post (no API key)
 
 Goal: get every top-level comment and the visible replies of a Reddit post as JSON/CSV — text, author, score, depth, date. No Reddit account, no API key.
 

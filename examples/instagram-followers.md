@@ -1,6 +1,6 @@
-# Export Instagram followers and following, track unfollows
-
 > *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
+# Export Instagram followers and following, track unfollows
 
 Goal: export the followers and following lists of a public Instagram account, mark mutual follows, and on repeated runs see who followed or unfollowed — without logging in with your own account.
 

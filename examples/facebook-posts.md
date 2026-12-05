@@ -1,6 +1,6 @@
-# Scrape Facebook Page posts: reactions, comments, video views
-
 > *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
+# Scrape Facebook Page posts: reactions, comments, video views
 
 Goal: pull the latest posts of any public Facebook Page or profile with all 7 reaction types, comment and share counts, video views, photos — filtered by date or keywords. No login.
 
